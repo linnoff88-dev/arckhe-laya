@@ -1,4 +1,4 @@
-[![arckhe-laya — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-laya/)
+[![arckhe-laya — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-laya/guia/index.html)
 
 # Laya ARCKHÉ AI — triagem prática em português
 
@@ -6,7 +6,7 @@
 
 Adaptação do [Laya, da Convai Innovations](https://github.com/NandhaKishorM/laya), com interface local, API, CLI e avaliação reproduzível. O SDK upstream permanece disponível; a aplicação adicional vive em `practical/`.
 
-**[Guia de uso](https://linnoff88-dev.github.io/arckhe-laya/guia/)** · **[Curso v2, em repositório separado](https://linnoff88-dev.github.io/arckhe-laya/laya-curso/)** · [README upstream preservado](docs/README-UPSTREAM.md)
+**[Guia de uso](https://linnoff88-dev.github.io/arckhe-laya/guia/index.html)** · **[Curso v2, em repositório separado](https://linnoff88-dev.github.io/arckhe-laya/laya-curso/)** · [README upstream preservado](docs/README-UPSTREAM.md)
 
 ## Começar
 
