@@ -4,14 +4,14 @@
 
 An adaptation of [Laya by Convai Innovations](https://github.com/NandhaKishorM/laya), with a local interface, API, CLI, and reproducible evaluation. The upstream SDK remains available; the additional application lives in `practical/`.
 
-**[User guide](https://linnoff88-dev.github.io/arckhe-/guia/en/)** · **[Course v2, in a separate repository](https://linnoff88-dev.github.io/arckhe-/)** · [Preserved upstream README](docs/README-UPSTREAM.md)
+**[User guide](https://linnoff88-dev.github.io/arckhe-laya/guia/en/)** · **[Course v2, in a separate repository](https://linnoff88-dev.github.io/arckhe-laya/arckhe-/)** · [Preserved upstream README](docs/README-UPSTREAM.md)
 
 ## Getting Started
 
 Python 3.10+ is recommended for the application (tested with 3.12). Internet access is needed on first load to download the checkpoint; CPU works, GPU is optional.
 
 ```bash
-git clone https://github.com/linnoff88-dev/laya.git
+git clone https://github.com/linnoff88-dev/arckhe-laya.git
 cd laya
 python3 -m venv .venv
 source .venv/bin/activate

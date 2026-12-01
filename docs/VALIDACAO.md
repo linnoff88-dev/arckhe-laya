@@ -12,4 +12,4 @@
 - Texto do curso legível sem JS; armazenamento bloqueado usa estado efêmero.
 - Contraste de prosa secundária sobre fundo: dark 7,53; claro/foco 7,24; sépia 4,83; alto contraste 12,18. Todos ≥4,5. Sem overflow em viewport de 390 px; console sem erros na rodada final.
 
-Limites: amostra sintética pequena; nêo é benchmark controlado de latência nem validaçêo de produçêo. Nêo executados treinamento, Jev ou suíte upstream e2e com todos os checkpoints. Artefatos de navegador no acervo local `../output/laya/`.
+Limites: amostra sintética pequena; nêo é benchmark controlado de latência nem validaçêo de produçêo. Nêo executados treinamento, Jev ou suíte upstream e2e com todos os checkpoints. Artefatos de navegador no acervo local `../output/arckhe-laya/`.

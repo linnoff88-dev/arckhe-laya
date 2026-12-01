@@ -69,7 +69,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -159,7 +159,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -249,7 +249,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -338,7 +338,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -429,7 +429,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -518,7 +518,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -608,7 +608,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -698,7 +698,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -788,7 +788,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -877,7 +877,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -966,7 +966,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -1056,7 +1056,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -1146,7 +1146,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -1236,7 +1236,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -1326,7 +1326,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null
@@ -1415,7 +1415,7 @@
         },
         "routing": {
           "model": "multilingual",
-          "repo": "convaiinnovations/laya/multilingual",
+          "repo": "convaiinnovations/arckhe-laya/multilingual",
           "reason": "explicit model='multilingual'",
           "detection": null,
           "workflow": null

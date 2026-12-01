@@ -5,7 +5,7 @@ Covers the two things routing is supposed to buy us:
   2. the shipped application presets still behave on English
 
 Run:  python3 tests/test_local_e2e.py [model_root]
-Defaults to ~/laya_models, expecting laya/, laya-multilingual/, laya-typed-decisions/.
+Defaults to ~/laya_models, expecting arckhe-laya/, laya-multilingual/, laya-typed-decisions/.
 """
 import json
 import os

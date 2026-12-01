@@ -161,7 +161,7 @@ check("route/explicit beats workflow",
 
 # decision payload shape
 d = r.route({"body": "मुझसे दो बार शुल्क लिया गया"}, Q_GENERIC)
-check("decision/has repo", d["repo"], "convaiinnovations/laya/multilingual")
+check("decision/has repo", d["repo"], "convaiinnovations/arckhe-laya/multilingual")
 check("decision/has reason", isinstance(d["reason"], str) and len(d["reason"]) > 0, True)
 check("decision/detection script", d["detection"]["script"], "devanagari")
 check("decision/.model property", d.model, "multilingual")
@@ -223,13 +223,13 @@ check("bundle/english is repo root", DEFAULT_MODELS["english"], (BUNDLE_REPO, No
 check("bundle/multilingual subfolder", DEFAULT_MODELS["multilingual"], (BUNDLE_REPO, "multilingual"))
 check("bundle/typed subfolder", DEFAULT_MODELS["typed-decisions"], (BUNDLE_REPO, "typed-decisions"))
 check("repo_str/root", _repo_str((BUNDLE_REPO, None)), "convaiinnovations/laya")
-check("repo_str/sub", _repo_str((BUNDLE_REPO, "multilingual")), "convaiinnovations/laya/multilingual")
+check("repo_str/sub", _repo_str((BUNDLE_REPO, "multilingual")), "convaiinnovations/arckhe-laya/multilingual")
 check("repo_str/plain string", _repo_str("some/repo"), "some/repo")
 
 r_bundle = Router()
 r_alone = Router(standalone_repos=True)
 check("bundle/default router uses bundle",
-      r_bundle.route({"m": "मुझसे दो बार"}, Q_GENERIC)["repo"], "convaiinnovations/laya/multilingual")
+      r_bundle.route({"m": "मुझसे दो बार"}, Q_GENERIC)["repo"], "convaiinnovations/arckhe-laya/multilingual")
 check("standalone/opt-in uses own repo",
       r_alone.route({"m": "मुझसे दो बार"}, Q_GENERIC)["repo"], "convaiinnovations/laya-multilingual")
 check("standalone/english unchanged",

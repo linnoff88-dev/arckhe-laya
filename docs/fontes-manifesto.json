@@ -1,7 +1,7 @@
 {
   "date": "2026-09-21",
   "upstream_commit": "42626c348753fbb17572a813127df2278a1ec527",
-  "local_archive": "/home/nmaldaner/projetos/output/laya/fontes",
+  "local_archive": "/home/nmaldaner/projetos/output/arckhe-laya/fontes",
   "files": [
     {
       "path": "jev-laya-visao-geral.md",
