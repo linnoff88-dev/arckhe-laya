@@ -13,7 +13,7 @@ Pushes concluídos nos remotos de destino:
 |---|---|---|
 | NeiMaldaner/portal | `32cd36f` | origin |
 | linnoff88-dev/ARCKHÉbuscas | `94071bf` | ARCKHÉbuscas |
-| linnoff88-dev/ARCKHÉpro | `02fc6e6` | origin |
+| linnoff88-dev/ARCKHÉ AI | `02fc6e6` | origin |
 
 Portal: entrada de curso, projeto, novidades e trilha Agentes Jarvis. Catálogos regenerados e os dois itens classificados. Content-base: 18.330 itens, incluindo 279 cursos e 239 projetos (restantes: 2.461 resumos, 157 wiki, 12.355 clips, 1.393 lives, 6 telegram e 1.440 prompts). Nêo foi consultado o Vercel.
 
