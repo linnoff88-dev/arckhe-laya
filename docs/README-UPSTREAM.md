@@ -243,7 +243,7 @@ triage = agent.predict({"message": "My payment failed twice"}, laya.triage_quest
 
 ## Benchmarks
 
-**Full report: [`BENCHMARKS.md`](BENCHMARKS.md)** — every run consolidated, languages and themes, with per-language detail for all 51 languages.
+**Full report: [`https://linnoff88-dev.github.io/arckhe-laya/`](https://linnoff88-dev.github.io/arckhe-laya/)** — every run consolidated, languages and themes, with per-language detail for all 51 languages.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/NandhaKishorM/arckhe-laya/main/assets/laya_benchmark.png" alt="Per-language accuracy for both checkpoints across 51 languages" width="100%" />
@@ -295,7 +295,7 @@ failure for anything branching on confidence.
 * **Soft distribution matching:** On typed-decisions, while Laya achieves higher argmax accuracy (0.766 vs 0.727), Jev achieves higher soft accuracy (0.580 vs 0.471) against the teacher's full probability distributions.
 * **Out-of-the-box raw calibration:** Before temperature scaling, the base checkpoint has higher raw ECE (0.213 vs 0.144). Laya achieves its 0.081 ECE after domain temperature fitting.
 
-Full detail, including every workflow and all 51 languages: **[`BENCHMARKS.md`](BENCHMARKS.md)**.
+Full detail, including every workflow and all 51 languages: **[`https://linnoff88-dev.github.io/arckhe-laya/`](https://linnoff88-dev.github.io/arckhe-laya/)**.
 
 ### typed-decisions, measured on all three checkpoints
 
@@ -387,7 +387,7 @@ Fine-tune Laya on your own domain data. The notebook runs on Kaggle's free 2xT4 
 the whole loop: build the dataset, train with RLCD (proper-scoring-rule rewards, GRPO-style
 policy gradient), fit calibration temperatures, evaluate, and push the result to the Hub.
 
-* **[`notebooks/laya_finetune_typed_decisions_2xT4_kaggle.ipynb`](notebooks/laya_finetune_typed_decisions_2xT4_kaggle.ipynb)**
+* **[`https://linnoff88-dev.github.io/arckhe-laya/`](https://linnoff88-dev.github.io/arckhe-laya/)**
 
 Fine-tuning is where most of the value is. On the typed-decisions benchmark the base
 checkpoints score near chance zero-shot (0.36 and 0.35 against a 0.318 random baseline),

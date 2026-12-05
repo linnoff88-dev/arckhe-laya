@@ -4,7 +4,7 @@
 
 Adaptación de [Laya, de Convai Innovations](https://github.com/NandhaKishorM/laya), con interfaz local, API, CLI y evaluación reproducible. El SDK upstream sigue disponible; la aplicación adicional está en `practical/`.
 
-**[Guía de uso](https://linnoff88-dev.github.io/arckhe-laya/guia/es/)** · **[Curso v2, en un repositorio separado](https://linnoff88-dev.github.io/arckhe-laya/arckhe-/)** · [README upstream preservado](docs/README-UPSTREAM.md)
+**[Guía de uso](https://linnoff88-dev.github.io/arckhe-laya/guia/es/)** · **[Curso v2, en un repositorio separado](https://linnoff88-dev.github.io/arckhe-laya/)** · [README upstream preservado](docs/README-UPSTREAM.md)
 
 ## Empezar
 
